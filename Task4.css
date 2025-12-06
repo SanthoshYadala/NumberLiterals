@@ -1,0 +1,86 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color:tomato;
+    margin: 0;                  /* Removed default margin */ /* margin is set to 0 to remove default spacing */ /* Changed margin to 0 for better layout */ 
+    padding: 0;                 /* Added padding for better spacing   */ /* padding is set to 0 to remove default spacing */ /* Changed padding to 0 for better layout */
+    color: black;
+    text-align: center;
+    display: flex;             /* Flexbox for centering content */ /* display flex is used to center the content */
+    justify-content: center;   /* Center horizontally */          /* justify-content center is used to center the content horizontally */
+    align-items: center;       /* Center vertically */            /* align-items center is used to center the content vertically */
+    height: 100vh;                 /* Full viewport height */         /* height 100vh is used to make the body full height of the viewport */
+
+}
+
+.container {
+    max-width: 600px;                     /* Increased max-width for better layout */ /* max-width is set to 600px for better layout */ /* Changed max-width to 600px for better layout */
+    margin: 0 auto;                      /* Center the container */ /* margin 0 auto is used to center the container */ 
+    background:lavenderblush;          /* Light background for contrast */
+    padding: 20px;                     /* Increased padding for better spacing */ /* padding is used to give space inside the container */
+    border-radius: 10px;                         /* Rounded corners */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    width: 90%;                                  /* Responsive width */
+    
+}
+
+h2 {                                      /* Styled heading */
+    text-align: center;                   /* Centered heading */
+    font-size: 28px;                      /* Increased font size */
+    color: #333;                        /* Darker text color for readability */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);  /* Subtle text shadow */
+    font-weight: bold;                          /* Bold font weight */
+    margin-bottom: 20px;                         /* Spacing below heading */
+
+}
+
+input[type="number"] {       /* Styled number input */
+    width: 87%;              /* Increased width for better usability */
+    padding: 10px;          /* Increased padding for better usability */    /* padding is uded to give space inside the input field */
+    margin: 10px 0;         /* Spacing around the input field */
+    border: 1px solid #ccc;  /* Light border color */
+    border-radius: 4px;         /* Rounded corners */
+}
+
+button {                     /* Styled button */
+    width: 90%;            /* Increased width for better usability */
+    padding: 10px;         /* Increased padding for better usability */
+    background:darksalmon;
+    color:black;
+    border: none;           /* No border */
+    border-radius: 4px;      /* Rounded corners */
+    cursor: pointer;         /* Pointer cursor on hover */
+    font-size: 16px;       /* Increased font size */
+}
+
+button:hover {              /* Button hover effect */
+    background:crimson;      /* Darker background on hover */
+}
+
+#error {              /* Styled error message */
+    color:black;
+    text-align: center;                 /* Centered error message */
+}
+#result {       
+    
+    font-size: 20px;
+    font-weight: bold;
+    color:black;
+    text-align: center;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    margin-bottom: 10px;            /* Spacing below result */ /* Added margin for better spacing */ /* margin bottom is used to give space below the result */
+    margin-top: 10px;               /* Spacing above result */ /* Added margin for better spacing */ /* margin top is used to give space above the result */    
+
+}
+footer{
+    background-color:brown;
+    color: white;
+    text-align: center;
+    padding: 10px 0;           /* Added padding for better spacing */ /* padding is used to give space inside the footer */ /* Changed padding to 10px 0 for better vertical spacing */ 
+    position: fixed;           /* Fixed position at the bottom */ /* Changed to fixed for consistent footer placement */ /* position fixed is used to fix the footer at the bottom */
+    bottom: 0;                 /* Align to bottom   */               /* bottom 0 is used to align the footer to the bottom */ /* Changed bottom to 0 for proper alignment */ 
+    width: 100%;                /* Full width */                     /* width 100% is used to make the footer full width */
+    font-size: 9pt;
+    font-weight: bold;
+}
+
+    
